@@ -1,6 +1,6 @@
 {
-  "version": "0.1.4",
-  "notes": "Rounded BaseStation thermometer Dock icon",
-  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.4/BaseStation-by-TrueET.dmg",
+  "version": "0.1.5",
+  "notes": "Dock icon stays on BaseStation thermometer while the app is running",
+  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.5/BaseStation-by-TrueET.dmg",
   "windows_url": ""
 }
