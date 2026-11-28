@@ -1,6 +1,6 @@
 {
-  "version": "0.1.8",
-  "notes": "Enter to sign in; Settings on left nav",
-  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.8/BaseStation-by-TrueET.dmg",
-  "windows_url": ""
+  "version": "0.1.9",
+  "notes": "Windows BaseStation.exe + Mac parity",
+  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.9/BaseStation-by-TrueET.dmg",
+  "windows_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.9/BaseStation-by-TrueET-windows.zip"
 }
