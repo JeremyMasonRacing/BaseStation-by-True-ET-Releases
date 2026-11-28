@@ -1,6 +1,6 @@
 {
-  "version": "0.1.7",
-  "notes": "Light scheme polish; dark logo; appearance switch no longer logs you out",
-  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.7/BaseStation-by-TrueET.dmg",
+  "version": "0.1.8",
+  "notes": "Enter to sign in; Settings on left nav",
+  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.8/BaseStation-by-TrueET.dmg",
   "windows_url": ""
 }
