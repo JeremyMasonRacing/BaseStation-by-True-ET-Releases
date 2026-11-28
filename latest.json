@@ -1,6 +1,6 @@
 {
-  "version": "0.1.2",
-  "notes": "BaseStation by TrueET branding, premium UI, live Station status, Look & updates Settings",
-  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.2/BaseStation-by-TrueET.dmg",
+  "version": "0.1.3",
+  "notes": "App installs as BaseStation.app for Dock Apps / Launchpad",
+  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.3/BaseStation-by-TrueET.dmg",
   "windows_url": ""
 }
