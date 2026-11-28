@@ -1,6 +1,6 @@
 {
-  "version": "0.1.10",
-  "notes": "Windows Setup.exe installer",
-  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.10/BaseStation-by-TrueET.dmg",
-  "windows_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.10/BaseStation-by-TrueET-Setup.exe"
+  "version": "0.1.11",
+  "notes": "Stable station link + Fit to data on charts",
+  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.11/BaseStation-by-TrueET.dmg",
+  "windows_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.11/BaseStation-by-TrueET-Setup.exe"
 }
