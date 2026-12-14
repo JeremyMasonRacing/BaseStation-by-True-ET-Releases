@@ -1,7 +1,6 @@
 {
-  "version": "0.1.12",
-  "notes": "Compact Station + Log Run; TrueET device name",
-  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.12/BaseStation-by-TrueET.dmg",
-  "windows_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.12/BaseStation-by-TrueET-Setup.exe"
+  "version": "0.1.13",
+  "notes": "Hardware Link dropdown fix; TrueET0001 only when station USB is detected",
+  "macos_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.13/BaseStation-by-TrueET.dmg",
+  "windows_url": "https://github.com/JeremyMasonRacing/BaseStation-by-True-ET-Releases/releases/download/v0.1.13/BaseStation-by-TrueET-Setup.exe"
 }
-
